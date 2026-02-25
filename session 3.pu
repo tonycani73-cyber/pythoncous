@@ -1,0 +1,32 @@
+print(5==5)
+print(1!=3)
+print(6>2)
+print(6<7)
+print(10>=4)
+print(6<=9)
+
+if number >10:
+    print("the number is more than ten")
+else:
+    print("the number is not more than ten")
+
+number1=2
+number2=5
+print(number1==number2)
+
+if number > 0:
+    print("The number is positive.")
+elif number == 0:
+    print("The number is zero.")
+else:
+    print("The number is negative.")
+
+if score > 50:
+    print("The score is passing.")
+else:
+    print("The score is not passing.")
+
+if number % 2 == 0:
+    print("The number is even.")
+else:
+    print("The number is odd.")
